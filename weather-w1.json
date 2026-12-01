@@ -1,66 +1,66 @@
 {
   "city": "北京昌平",
-  "updateTime": "2026-12-01 12:04",
+  "updateTime": "2026-12-02 06:58",
   "today": {
-    "date": "2026-12-01",
-    "week": "星期二",
+    "date": "2026-12-02",
+    "week": "星期三",
     "weather": "阴",
     "weatherCode": "3",
-    "tempMax": 7,
+    "tempMax": 8,
     "tempMin": -2,
-    "humidity": 24,
-    "windDir": "东风",
+    "humidity": 64,
+    "windDir": "北风",
     "windScale": "1级",
-    "windSpeed": 6,
-    "pressure": 1032,
-    "visibility": 21.6,
-    "sunrise": "07:17",
+    "windSpeed": 2,
+    "pressure": 1024,
+    "visibility": 17.5,
+    "sunrise": "07:18",
     "sunset": "16:49",
     "uv": "弱",
-    "aqi": 30,
-    "aqiLevel": "优",
-    "feelsLike": 1
+    "aqi": 60,
+    "aqiLevel": "良",
+    "feelsLike": -6
   },
   "forecast": [
     {
-      "date": "2026-12-02",
-      "week": "星期三",
-      "weather": "阴",
-      "weatherCode": "3",
-      "tempMax": 7,
-      "tempMin": -2
-    },
-    {
       "date": "2026-12-03",
       "week": "星期四",
-      "weather": "晴间多云",
-      "weatherCode": "1",
-      "tempMax": 7,
-      "tempMin": -1
+      "weather": "多云",
+      "weatherCode": "2",
+      "tempMax": 6,
+      "tempMin": 0
     },
     {
       "date": "2026-12-04",
       "week": "星期五",
-      "weather": "阴",
-      "weatherCode": "3",
+      "weather": "多云",
+      "weatherCode": "2",
       "tempMax": 6,
       "tempMin": -3
     },
     {
       "date": "2026-12-05",
       "week": "星期六",
-      "weather": "小毛毛雨",
-      "weatherCode": "51",
-      "tempMax": 6,
+      "weather": "中雪",
+      "weatherCode": "73",
+      "tempMax": 4,
       "tempMin": -1
     },
     {
       "date": "2026-12-06",
       "week": "星期日",
-      "weather": "小雪",
-      "weatherCode": "71",
-      "tempMax": 5,
-      "tempMin": 0
+      "weather": "中雪",
+      "weatherCode": "73",
+      "tempMax": 4,
+      "tempMin": 1
+    },
+    {
+      "date": "2026-12-07",
+      "week": "星期一",
+      "weather": "中雪",
+      "weatherCode": "73",
+      "tempMax": 4,
+      "tempMin": -2
     }
   ]
 }
