@@ -1,66 +1,66 @@
 {
   "city": "山东莘县",
-  "updateTime": "2026-12-02 06:58",
+  "updateTime": "2026-12-03 02:06",
   "today": {
-    "date": "2026-12-02",
-    "week": "星期三",
-    "weather": "阴",
-    "weatherCode": "3",
-    "tempMax": 16,
-    "tempMin": 7,
-    "humidity": 77,
-    "windDir": "东南风",
-    "windScale": "1级",
-    "windSpeed": 2,
-    "pressure": 1023,
-    "visibility": 11.1,
-    "sunrise": "07:10",
+    "date": "2026-12-03",
+    "week": "星期四",
+    "weather": "多云",
+    "weatherCode": "2",
+    "tempMax": 12,
+    "tempMin": 5,
+    "humidity": 58,
+    "windDir": "北风",
+    "windScale": "3级",
+    "windSpeed": 16,
+    "pressure": 1025,
+    "visibility": 12.9,
+    "sunrise": "07:11",
     "sunset": "17:02",
-    "uv": "弱",
+    "uv": "中等",
     "aqi": 90,
     "aqiLevel": "良",
-    "feelsLike": 5
+    "feelsLike": 2
   },
   "forecast": [
-    {
-      "date": "2026-12-03",
-      "week": "星期四",
-      "weather": "多云",
-      "weatherCode": "2",
-      "tempMax": 12,
-      "tempMin": 5
-    },
     {
       "date": "2026-12-04",
       "week": "星期五",
       "weather": "毛毛雨",
       "weatherCode": "53",
-      "tempMax": 16,
+      "tempMax": 17,
       "tempMin": 6
     },
     {
       "date": "2026-12-05",
       "week": "星期六",
-      "weather": "小阵雨",
-      "weatherCode": "80",
+      "weather": "小雨",
+      "weatherCode": "61",
       "tempMax": 13,
       "tempMin": 3
     },
     {
       "date": "2026-12-06",
       "week": "星期日",
-      "weather": "阴",
-      "weatherCode": "3",
+      "weather": "小毛毛雨",
+      "weatherCode": "51",
       "tempMax": 6,
-      "tempMin": 3
+      "tempMin": 2
     },
     {
       "date": "2026-12-07",
       "week": "星期一",
-      "weather": "小雪",
-      "weatherCode": "71",
-      "tempMax": 5,
-      "tempMin": 1
+      "weather": "中雪",
+      "weatherCode": "73",
+      "tempMax": 4,
+      "tempMin": -1
+    },
+    {
+      "date": "2026-12-08",
+      "week": "星期二",
+      "weather": "中雪",
+      "weatherCode": "73",
+      "tempMax": 2,
+      "tempMin": -2
     }
   ]
 }
