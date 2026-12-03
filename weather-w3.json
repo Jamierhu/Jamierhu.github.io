@@ -1,57 +1,49 @@
 {
   "city": "山东莘县",
-  "updateTime": "2026-12-03 02:06",
+  "updateTime": "2026-12-04 03:50",
   "today": {
-    "date": "2026-12-03",
-    "week": "星期四",
-    "weather": "多云",
-    "weatherCode": "2",
-    "tempMax": 12,
-    "tempMin": 5,
-    "humidity": 58,
-    "windDir": "北风",
+    "date": "2026-12-04",
+    "week": "星期五",
+    "weather": "小毛毛雨",
+    "weatherCode": "51",
+    "tempMax": 16,
+    "tempMin": 7,
+    "humidity": 80,
+    "windDir": "南风",
     "windScale": "3级",
-    "windSpeed": 16,
-    "pressure": 1025,
-    "visibility": 12.9,
+    "windSpeed": 19,
+    "pressure": 1020,
+    "visibility": 10.7,
     "sunrise": "07:11",
     "sunset": "17:02",
     "uv": "中等",
     "aqi": 90,
     "aqiLevel": "良",
-    "feelsLike": 2
+    "feelsLike": 4
   },
   "forecast": [
     {
-      "date": "2026-12-04",
-      "week": "星期五",
-      "weather": "毛毛雨",
-      "weatherCode": "53",
-      "tempMax": 17,
-      "tempMin": 6
-    },
-    {
       "date": "2026-12-05",
       "week": "星期六",
-      "weather": "小雨",
-      "weatherCode": "61",
-      "tempMax": 13,
-      "tempMin": 3
+      "weather": "毛毛雨",
+      "weatherCode": "53",
+      "tempMax": 12,
+      "tempMin": 5
     },
     {
       "date": "2026-12-06",
       "week": "星期日",
-      "weather": "小毛毛雨",
-      "weatherCode": "51",
+      "weather": "毛毛雨",
+      "weatherCode": "53",
       "tempMax": 6,
-      "tempMin": 2
+      "tempMin": 3
     },
     {
       "date": "2026-12-07",
       "week": "星期一",
-      "weather": "中雪",
-      "weatherCode": "73",
-      "tempMax": 4,
+      "weather": "阵雪",
+      "weatherCode": "85",
+      "tempMax": 3,
       "tempMin": -1
     },
     {
@@ -59,8 +51,16 @@
       "week": "星期二",
       "weather": "中雪",
       "weatherCode": "73",
-      "tempMax": 2,
-      "tempMin": -2
+      "tempMax": 3,
+      "tempMin": -1
+    },
+    {
+      "date": "2026-12-09",
+      "week": "星期三",
+      "weather": "阴",
+      "weatherCode": "3",
+      "tempMax": 4,
+      "tempMin": -3
     }
   ]
 }
