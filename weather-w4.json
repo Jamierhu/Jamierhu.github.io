@@ -1,6 +1,6 @@
 {
   "city": "山东莱州",
-  "updateTime": "2026-12-14 02:14",
+  "updateTime": "2026-12-14 16:08",
   "today": {
     "date": "2026-12-14",
     "week": "星期一",
@@ -8,18 +8,18 @@
     "weatherCode": "71",
     "tempMax": 0,
     "tempMin": -2,
-    "humidity": 76,
+    "humidity": 70,
     "windDir": "北风",
     "windScale": "5级",
-    "windSpeed": 34,
-    "pressure": 1035,
-    "visibility": 12.5,
+    "windSpeed": 29,
+    "pressure": 1036,
+    "visibility": 15.5,
     "sunrise": "07:05",
     "sunset": "16:43",
     "uv": "弱",
-    "aqi": 90,
+    "aqi": 60,
     "aqiLevel": "良",
-    "feelsLike": -8
+    "feelsLike": -9
   },
   "forecast": [
     {
@@ -41,8 +41,8 @@
     {
       "date": "2026-12-17",
       "week": "星期四",
-      "weather": "阴",
-      "weatherCode": "3",
+      "weather": "晴间多云",
+      "weatherCode": "1",
       "tempMax": 3,
       "tempMin": -1
     },
@@ -52,7 +52,7 @@
       "weather": "阴",
       "weatherCode": "3",
       "tempMax": 3,
-      "tempMin": -2
+      "tempMin": -3
     },
     {
       "date": "2026-12-19",
@@ -60,7 +60,7 @@
       "weather": "阴",
       "weatherCode": "3",
       "tempMax": 3,
-      "tempMin": -2
+      "tempMin": -3
     }
   ]
 }
