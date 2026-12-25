@@ -1,18 +1,18 @@
 {
   "city": "北京昌平",
-  "updateTime": "2026-12-26 00:18",
+  "updateTime": "2026-12-26 05:27",
   "today": {
     "date": "2026-12-26",
     "week": "星期六",
-    "weather": "晴",
-    "weatherCode": "0",
+    "weather": "晴间多云",
+    "weatherCode": "1",
     "tempMax": -3,
-    "tempMin": -11,
-    "humidity": 29,
-    "windDir": "西北风",
-    "windScale": "2级",
-    "windSpeed": 10,
-    "pressure": 1042,
+    "tempMin": -12,
+    "humidity": 34,
+    "windDir": "西风",
+    "windScale": "1级",
+    "windSpeed": 3,
+    "pressure": 1038,
     "visibility": 20.5,
     "sunrise": "07:35",
     "sunset": "16:55",
@@ -33,17 +33,17 @@
     {
       "date": "2026-12-28",
       "week": "星期一",
-      "weather": "晴间多云",
-      "weatherCode": "1",
-      "tempMax": 3,
-      "tempMin": -7
+      "weather": "晴",
+      "weatherCode": "0",
+      "tempMax": 4,
+      "tempMin": -8
     },
     {
       "date": "2026-12-29",
       "week": "星期二",
-      "weather": "阴",
-      "weatherCode": "3",
-      "tempMax": 2,
+      "weather": "晴间多云",
+      "weatherCode": "1",
+      "tempMax": 3,
       "tempMin": -9
     },
     {
@@ -51,7 +51,7 @@
       "week": "星期三",
       "weather": "阴",
       "weatherCode": "3",
-      "tempMax": 2,
+      "tempMax": 1,
       "tempMin": -7
     },
     {
