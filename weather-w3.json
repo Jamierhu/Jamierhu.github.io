@@ -1,6 +1,6 @@
 {
   "city": "山东莘县",
-  "updateTime": "2026-12-26 16:17",
+  "updateTime": "2026-12-26 23:05",
   "today": {
     "date": "2026-12-26",
     "week": "星期六",
@@ -8,18 +8,18 @@
     "weatherCode": "0",
     "tempMax": 1,
     "tempMin": -8,
-    "humidity": 26,
-    "windDir": "西风",
-    "windScale": "1级",
+    "humidity": 48,
+    "windDir": "西南风",
+    "windScale": "2级",
     "windSpeed": 6,
-    "pressure": 1034,
-    "visibility": 13.5,
+    "pressure": 1033,
+    "visibility": 13.2,
     "sunrise": "07:26",
     "sunset": "17:09",
     "uv": "弱",
     "aqi": 90,
     "aqiLevel": "良",
-    "feelsLike": -5
+    "feelsLike": -10
   },
   "forecast": [
     {
@@ -33,10 +33,10 @@
     {
       "date": "2026-12-28",
       "week": "星期一",
-      "weather": "阴",
-      "weatherCode": "3",
+      "weather": "多云",
+      "weatherCode": "2",
       "tempMax": 6,
-      "tempMin": -4
+      "tempMin": -5
     },
     {
       "date": "2026-12-29",
@@ -49,8 +49,8 @@
     {
       "date": "2026-12-30",
       "week": "星期三",
-      "weather": "小毛毛雨",
-      "weatherCode": "51",
+      "weather": "阴",
+      "weatherCode": "3",
       "tempMax": 5,
       "tempMin": -1
     },
@@ -59,8 +59,8 @@
       "week": "星期四",
       "weather": "阴",
       "weatherCode": "3",
-      "tempMax": 7,
-      "tempMin": -7
+      "tempMax": 6,
+      "tempMin": -4
     }
   ]
 }
