@@ -1,6 +1,6 @@
 {
   "city": "河北邯郸",
-  "updateTime": "2026-12-28 05:16",
+  "updateTime": "2026-12-28 09:29",
   "today": {
     "date": "2026-12-28",
     "week": "星期一",
@@ -8,18 +8,18 @@
     "weatherCode": "2",
     "tempMax": 5,
     "tempMin": -2,
-    "humidity": 29,
+    "humidity": 27,
     "windDir": "北风",
-    "windScale": "2级",
-    "windSpeed": 9,
-    "pressure": 1023,
-    "visibility": 14.1,
+    "windScale": "1级",
+    "windSpeed": 5,
+    "pressure": 1026,
+    "visibility": 14.0,
     "sunrise": "07:33",
     "sunset": "17:13",
     "uv": "弱",
     "aqi": 90,
     "aqiLevel": "良",
-    "feelsLike": -6
+    "feelsLike": -4
   },
   "forecast": [
     {
